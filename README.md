@@ -27,7 +27,7 @@ Everything in this repository was done on systems I own or on platforms built fo
 | 1 | Cybersecurity primer and rules of engagement | Done |
 | 2 to 3 | Linux fundamentals |Done — Labs 1 & 2, Bandit 0-10 (see notes/)|
 | — | OverTheWire Bandit (levels 0-10) |(see notes/) |
-| 4 | Computer networks, Part 1 | Done — TCP/UDP, IP basics, binary conversion, subnetting (notes/) |
+| 4 | Computer networks, Part 1 | Almost done — ports/protocols, defenses, access control (notes/); crypto pending |
 | 5 to 6 | Computer networks, Part 2 | Not started |
 | 7 to 9 | Python and Bash scripting | Not started |
 | 10 | SQL | Not started |
