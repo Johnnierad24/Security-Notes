@@ -28,7 +28,7 @@ Everything in this repository was done on systems I own or on platforms built fo
 | 2 to 3 | Linux fundamentals |Done — Labs 1 & 2, Bandit 0-10 (see notes/)|
 | — | OverTheWire Bandit (levels 0-10) |(see notes/) |
 | 4 | Computer networks, Part 1 |Done — all sections complete (notes/) |
-| 5 to 6 | Computer networks, Part 2 |Theory done — firewalls through hardening (notes/); labs pending |
+| 5 to 6 | Computer networks, Part 2 |Labs started — Lab 3 in progress (notes/lab-3-part1.md) |
 | 7 to 9 | Python and Bash scripting | Not started |
 | 10 | SQL | Not started |
 | 11 to 12 | Recon and OSINT | Not started |
